@@ -1,8 +1,31 @@
-# Flutter Shop Case
+# Flutter Shop Case (Layered Mobile E-Commerce Architecture)
 
 A mobile shopping application built with Flutter, featuring authentication, product browsing, cart management, and checkout flow.
 
 <img src="docs/preview.webp" alt="preview" width="300">
+
+<details close>
+<summary>TL;DR</summary>
+
+• Designed and implemented a modular, testable Flutter shopping application featuring authentication, dynamic product browsing, persistent cart management, and a complete checkout flow — all structured via a clean layered architecture (Presentation → State Management → Services → Models + Local Storage).
+
+• Authentication & Session: Built sign-in/sign-up forms with floating labels, demo credentials (`demouser`/`demouser`), and persistent login state via SharedPreferences; auth state managed through AuthProvider with clear separation from UI logic.
+
+• Product Discovery & Search: Implemented real-time search across name/description/category with relevance-based sorting (Name > Description > Category); keyword persists across navigation tabs and clears on Home return; category filter chips and popularity-based grid sorting enhance UX.
+
+• State Management & Navigation: Leveraged Provider pattern across 5 dedicated providers (Auth, Product, Cart, Theme, Navigation) for reactive, testable state updates; tab-based navigation with IndexedStack preserves page state and supports "Enter to Search" and "See All" shortcuts.
+
+• Background Processing & Performance: Engineered isolate-based background tasks (cache cleanup, analytics sync, prefetching) to maintain 60fps UI responsiveness; theme persistence and session caching optimized via SharedPreferences with minimal I/O overhead.
+
+• Backend Integration Ready: All network-dependent operations (`signIn()`, `getProducts()`, etc.) are clearly marked with `NOTE:` placeholders; companion docs ([BACKEND_DATA_FETCH.md](docs/BACKEND_DATA_FETCH.md)) provide endpoint specs, JSON contracts, and file-level update guidance for seamless API adoption.
+
+• Testing & Maintainability: Comprehensive test suite covering models, services, providers, and widget integration; code annotations (`IMPORTANT:`, `SESSION CACHE:`) accelerate onboarding and reduce integration errors.
+
+• Tech Stack: Flutter ≥3.11.4, Dart ≥3.11.4, provider, shared_preferences, http, uuid, intl; architecture documented via Mermaid diagrams in [HLD.md](docs/HLD.md).
+
+• Outcome: Delivered a scalable, locally-functional e-commerce foundation that balances developer ergonomics (clear separation of concerns, annotated integration points) with end-user experience (smooth navigation, persistent state, responsive search) — ready for backend integration or white-label adaptation.
+
+</details>
 
 <br>
 
