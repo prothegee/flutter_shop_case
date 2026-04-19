@@ -2,7 +2,7 @@
 
 A mobile shopping application built with Flutter, featuring authentication, product browsing, cart management, and checkout flow.
 
-![preview](docs/preview.webp)
+<img src="docs/preview.webp" alt="preview" width="300">
 
 <br>
 
